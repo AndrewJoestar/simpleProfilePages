@@ -1,0 +1,137 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+
+  background-color: #f5ebe0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 2em;
+  overflow: auto;
+}
+
+.app {
+  text-align: center;
+  width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 650px;
+  margin: 2em auto;
+  padding: 1.5em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.profilePicture {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  margin-top: 0.5em;
+  border: 3px solid #58514c;
+}
+
+.profilename {
+  margin: 0.5em 0 1em 0;
+  font-weight: 700;
+  color: #333;
+}
+
+.card-container {
+  width: 100%;
+  padding: 0 1em 1em 1em;
+}
+
+.card-row {
+  display: flex;
+  gap: 1.5em;
+  width: 100%;
+}
+
+.left-card {
+  width: 38%;
+  padding: 1.5em;
+  background-color: #a3b18a;
+  border-radius: 12px;
+  color: #58514c;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  height: min-content;
+}
+
+.custom-leftbutton {
+  background: none;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  text-align: left;
+  padding: 0.75rem 0.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.custom-leftbutton p {
+  /* padding: 1.5em 0; */
+  margin: 0;
+  color: #58514c;
+}
+
+.custom-leftbutton:hover,
+.custom-leftbutton.active {
+  background-color: #c2c9b6;
+  color: #333;
+}
+
+.right-card {
+  width: 62%;
+  padding: 1.5em;
+  background-color: #f8f4ee;
+  border-radius: 12px;
+  color: #58514c;
+  text-align: left;
+  /* background-color */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+  min-height: 200px;
+}
+
+.custom-rightcontent {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+
+  background: none;
+  border: none;
+  width: 100%;
+  padding: 0;
+}
+
+.custom-rightcontent p {
+  margin: 0;
+  font-weight: 600;
+}
+
+.content {
+  padding: 0.5em 0;
+}
